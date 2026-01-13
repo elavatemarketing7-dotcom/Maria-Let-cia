@@ -1,0 +1,8 @@
+{
+  "name": "Dra. Maria Letícia - Harmonização Facial Premium",
+  "description": "Uma experiência exclusiva de harmonização facial focada em autoridade, naturalidade e conversão via WhatsApp.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
